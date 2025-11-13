@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>African NLP Sentiment Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>African NLP Sentiment Analysis</h1>
+            <p>Compare three different sentiment analysis models</p>
+        </header>
+
+        <div class="input-section">
+            <label for="text-input">Enter text to analyze:</label>
+            <textarea id="text-input" placeholder="Type or paste your text here..."></textarea>
+            <button id="analyze-btn">Analyze Sentiment</button>
+        </div>
+
+        <div class="results-section" id="results">
+            <div class="model-result">
+                <h3>TF-IDF Model</h3>
+                <div class="result-content" id="tfidf-result">
+                    <p class="waiting">Waiting for input...</p>
+                </div>
+            </div>
+
+            <div class="model-result">
+                <h3>SVM Model</h3>
+                <div class="result-content" id="svm-result">
+                    <p class="waiting">Waiting for input...</p>
+                </div>
+            </div>
+
+            <div class="model-result">
+                <h3>BERT Model</h3>
+                <div class="result-content" id="bert-result">
+                    <p class="waiting">Waiting for input...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
